@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Image Generator</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      width: 350px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: #2575fc;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      width: 95%;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .enhance-btn {
+      background: #ff9800;
+      color: white;
+    }
+
+    .enhance-btn:hover {
+      background: #e68900;
+    }
+
+    .generate-btn {
+      background: #2575fc;
+      color: white;
+    }
+
+    .generate-btn:hover {
+      background: #1a5edb;
+    }
+
+    p {
+      margin: 15px 0;
+      font-size: 14px;
+      color: #444;
+    }
+
+    img {
+      margin-top: 15px;
+      width: 100%;
+      border-radius: 10px;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>AI Prompt Enhancer</h2>
+
+  <input type="text" id="textInput" placeholder="Enter prompt" />
+
+  <button class="enhance-btn" onclick="enhanceText()">Enhance</button>
+  <p id="enhancedText"></p>
+
+  <button class="generate-btn" onclick="generateImage()">Generate Image</button>
+
+  <img id="imageResult" />
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
